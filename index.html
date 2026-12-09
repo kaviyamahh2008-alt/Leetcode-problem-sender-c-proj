@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily LeetCode Problem Sender</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">⚡ CodeDaily</div>
+    <span class="tag">STUDENT CODING ASSISTANT</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">BUILD A DAILY CODING HABIT</p>
+      <h1>Daily LeetCode<br><span>Problem Sender</span></h1>
+      <p class="intro">One coding challenge every day. Small practice, stronger skills.</p>
+    </section>
+
+    <section class="panel">
+      <div class="panel-heading">
+        <div>
+          <p class="eyebrow">TODAY'S CHALLENGE</p>
+          <h2 id="problemTitle">Loading problem...</h2>
+        </div>
+        <span class="difficulty" id="difficulty">Easy</span>
+      </div>
+      <p id="problemDescription" class="description"></p>
+      <div class="example">
+        <strong>Example</strong>
+        <code id="exampleText"></code>
+      </div>
+      <div class="meta">
+        <span>⏱ Suggested time: 20 minutes</span>
+        <span>💻 Practice daily</span>
+      </div>
+    </section>
+
+    <section class="panel form-panel">
+      <p class="eyebrow">DAILY EMAIL REMINDER</p>
+      <h2>Send today's problem</h2>
+      <label for="studentName">Student name</label>
+      <input id="studentName" type="text" placeholder="Enter your name">
+      <label for="studentEmail">Email address</label>
+      <input id="studentEmail" type="email" placeholder="student@example.com">
+      <button id="sendButton">Send Daily Problem <span>→</span></button>
+      <p id="status" class="status" aria-live="polite">Demo mode: this page displays a simulated email result.</p>
+    </section>
+
+    <section class="stats">
+      <div><strong>01</strong><span>Problem per day</span></div>
+      <div><strong>20 min</strong><span>Suggested practice</span></div>
+      <div><strong>100%</strong><span>Consistency goal</span></div>
+    </section>
+    <footer>Daily LeetCode Problem Sender · Student Project Demo</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
